@@ -1,0 +1,71 @@
+html {
+  font-size: 10px;
+}
+
+body {
+  font-family: $primary-font;
+  font-weight: 400;
+
+  &::-webkit-scrollbar {
+    width: 5px;
+    border-radius: 10px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: #ffffff;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    // background: #002256cf;
+    background: #d8d0d0;
+
+    border-radius: 10px 0 0 10px;
+
+    &:hover {
+      background: #d8d0d0;
+    }
+  }
+}
+
+.container {
+  max-width: 1240px;
+  padding: 0 15px;
+  margin: 0 auto;
+  width: 100%;
+
+  @include breakpoint(ipad) {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  @include breakpoint(mobile) {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+
+
+// main {
+//   padding: 20px 0;
+// }
+
+input {
+  &:is([type="checkbox"], [type="radio"]) {
+    accent-color: #E91B1A;
+    scale: 1.2;
+
+    &:hover {
+      accent-color: #E91B1A;
+
+    }
+  }
+}
+
+:disabled{
+  cursor: no-drop;
+}
+
+.custom-scrollbar {
+  @include custom-scrollbar();
+}

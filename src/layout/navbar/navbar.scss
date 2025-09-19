@@ -1,0 +1,28 @@
+.search-wrapper{
+    max-width: 160px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+
+    input{
+        background-color: transparent;
+        width: 120px;
+        @apply text-black-800 font-light;
+
+        &:focus{
+            outline: none;
+        }
+
+        &::placeholder{
+            @apply text-base font-light;
+        }
+    }
+}
+
+.menu-tab {
+    li{
+        &.active{
+            color: #bb0100;
+        }
+    }
+}

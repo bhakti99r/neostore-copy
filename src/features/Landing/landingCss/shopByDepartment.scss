@@ -1,0 +1,170 @@
+.shop-department-card {
+    max-width: 188px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    padding: 36px 0;
+    border: 0.5px solid #BFBFBF;
+
+    &:hover {
+        @apply bg-red-500 text-white;
+        transition: all 0.3s ease;
+        transform: scale(1.1);
+
+        .shop-department-card-label {
+            color: white;
+        }
+
+    }
+
+    img {
+        margin: 0 auto;
+        height: 84px;
+        width: 84px;
+        object-fit: contain;
+    }
+
+    &-label {
+        @apply text-black-400 text-3xl font-medium;
+    }
+
+}
+
+.trending-card{
+    &-img{
+        width: 219px;
+        height: auto;
+        margin-bottom: 10px;
+    }
+}
+
+.special-offer{
+    border: 1px solid #E91B1A;
+    
+    &-timer-wrapper{
+        position: absolute;
+        top: -24px;
+        left: 75px;
+        background: white;
+    }
+
+
+    .specialimg{
+        
+    }
+}
+
+.furniturebudget{
+    @apply flex justify-between gap-5 ;
+    &-item{
+        @apply bg-black-200;
+        max-width: 339px;
+        width: 100%;
+
+
+    }
+}
+
+.bestproduct{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    justify-content: center;
+    gap: 20px;
+
+    & > div{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        // justify-content: center;
+
+        img{
+            background-color: #EDEDED;
+            height: 185px;
+            width: 185px;
+        }
+    }
+}
+
+.newarrival,.perfectfit,.newcollection{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+}
+
+.newarrival{
+    background-image: url("../../../assets/images/homepage/newarrival-sofa.svg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 454px;
+    max-width: 315px;
+}
+
+.perfectfit{
+    background-image: url("../../../assets/images/homepage/perfect-fit-home.svg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    max-width: 570px;
+    width: 100%;
+    height: 454px;
+}
+
+.newcollection{
+    background-image: url("../../../assets/images/homepage/newcollection.svg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    max-width: 315px;
+    width: 100%;
+    height: 454px;
+}
+
+
+// ourblog-box
+
+.ourblog-box{
+
+    @apply text-center;
+    border: 1px solid #dbdad7;
+    .ourblog-img{
+        // max-width: 360px;
+        width: 100%;
+        object-fit: contain;
+        height: 243px;
+    }
+
+    .ourblog-img-wrapper{
+        background-color: #dbdad7;
+        position: relative;
+
+        .date-month{
+            position: absolute;
+            top: 20px;
+            left: 10px;
+        }
+    }
+}
+
+.newsandoffer{
+    max-width: 300px;
+    width: 100%;
+    margin: 0 auto;
+    &>div{
+        display: flex;
+        justify-content: space-between;
+
+    }
+    input{
+        padding: 5px;
+        width: 100%;
+        outline: none;
+        font-size: 14px;
+        color: #7F7F7F;
+        &::placeholder{
+            font-size: 14px;
+            color: #7F7F7F;
+        }
+    }
+}

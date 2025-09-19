@@ -1,0 +1,19 @@
+
+.hovericons {
+    svg {
+        @apply mb-4 cursor-pointer h-6 w-6 text-[12px];
+
+        &:hover {
+            @apply bg-white rounded-full transition-all duration-300 ease-in-out;
+        }
+    }
+}
+
+.pagination-btn:first-child svg,.pagination-btn:last-child svg {
+    height: 30px;
+    width: 30px;
+}
+
+.pagination-btn:disabled {
+    cursor: not-allowed;
+}

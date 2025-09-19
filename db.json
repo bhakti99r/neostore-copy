@@ -1,0 +1,222 @@
+{
+  "users": [
+    {
+      "id": "e8f4",
+      "firstName": "Amit",
+      "lastName": "Yadav",
+      "email": "amit.yadav@neosoftmail.com",
+      "password": "Momdad@12345",
+      "role": "customer",
+      "cart": [],
+      "wishlist": [
+        {
+          "productId": "0",
+          "quantity": 1
+        }
+      ],
+      "wishList": [
+        {
+          "productId": "2",
+          "quantity": 5
+        },
+        {
+          "productId": "4",
+          "quantity": 25
+        },
+        {
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "f4c9",
+      "fName": "Nayna",
+      "lName": "patil",
+      "email": "naynapatil1@gmail.com",
+      "password": "123",
+      "role": "customer",
+      "cart": [
+        {
+          "productId": "0",
+          "quantity": 1
+        },
+        {
+          "productId": "2",
+          "quantity": 1
+        }
+      ],
+      "wishlist": [
+        {
+          "productId": "0",
+          "quantity": 1
+        },
+        {
+          "productId": "2",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "ac45",
+      "fName": "viraj",
+      "lName": "tandel",
+      "email": "viraj.tandel@neosoftmail.com",
+      "password": "123456",
+      "role": "customer",
+      "cart": [
+        {
+          "productId": "0",
+          "quantity": 6
+        }
+      ],
+      "wishlist": [
+        {
+          "productId": "0",
+          "quantity": 18
+        },
+        {
+          "productId": "4",
+          "quantity": 4
+        },
+        {
+          "productId": "6",
+          "quantity": 1
+        },
+        {
+          "productId": "2",
+          "quantity": 10
+        },
+        {
+          "productId": "5",
+          "quantity": 2
+        },
+        {
+          "productId": "7",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "8bd5",
+      "fName": "bhakti",
+      "lName": "Rane",
+      "email": "bhakti.rane@neosoftmail1.com",
+      "password": "123456",
+      "role": "customer",
+      "wishlist": [],
+      "cart": [
+        {
+          "productId": "0",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "0",
+      "title": "bedsidetable",
+      "brand": "bedsidetable",
+      "image": "/src/assets/images/products/table/bedsidetable.svg",
+      "price": 42,
+      "rating": "",
+      "category": "furniture",
+      "discountPercentage": 5.8,
+      "stockQuantity": 50
+    },
+    {
+      "id": "1",
+      "title": "bedsidetable",
+      "brand": "bedsidetable",
+      "image": "/src/assets/images/products/table/handing-lamp.svg",
+      "price": 42,
+      "rating": "",
+      "category": "home-decore",
+      "discountPercentage": 5.8,
+      "stockQuantity": 50
+    },
+    {
+      "id": "2",
+      "title": "bedsidetable",
+      "brand": "bedsidetable",
+      "image": "/src/assets/images/products/chair/chair3.svg",
+      "price": 42,
+      "rating": "",
+      "category": "furniture",
+      "discountPercentage": 5.8,
+      "stockQuantity": 50
+    },
+    {
+      "id": "3",
+      "title": "bedsidetable",
+      "brand": "bedsidetable",
+      "image": "/src/assets/images/homepage/modern-clock.svg",
+      "price": 42,
+      "rating": "",
+      "category": "home-decore",
+      "discountPercentage": 5.8,
+      "stockQuantity": 50
+    },
+    {
+      "id": "4",
+      "title": "bedsidetable",
+      "brand": "bedsidetable",
+      "image": "/src/assets/images/products/table/table1.svg",
+      "price": 42,
+      "rating": "",
+      "category": "furniture",
+      "discountPercentage": 5.8,
+      "stockQuantity": 50
+    },
+    {
+      "id": "5",
+      "title": "bedsidetable",
+      "brand": "bedsidetable",
+      "image": "/src/assets/images/products/chair/floded-chair.svg",
+      "price": 42,
+      "rating": "",
+      "category": "furniture",
+      "discountPercentage": 5.8,
+      "stockQuantity": 50
+    },
+    {
+      "id": "6",
+      "title": "bedsidetable",
+      "brand": "bedsidetable",
+      "image": "/src/assets/images/products/chair/chair1.svg",
+      "price": 42,
+      "rating": "",
+      "category": "furniture",
+      "discountPercentage": 5.8,
+      "stockQuantity": 50
+    },
+    {
+      "id": "7",
+      "title": "bedsidetable",
+      "brand": "bedsidetable",
+      "image": "/src/assets/images/products/chair/chair2.svg",
+      "price": 42,
+      "rating": "",
+      "category": "furniture",
+      "discountPercentage": 5.8,
+      "stockQuantity": 50
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "abc123",
+      "userId": "19a8",
+      "items": [
+        {
+          "productId": "2",
+          "quantity": 1,
+          "priceAtPurchase": 42
+        }
+      ],
+      "totalAmount": 42,
+      "status": "processing",
+      "orderedAt": "2024-03-05T15:30:00Z",
+      "id": "4966"
+    }
+  ]
+}

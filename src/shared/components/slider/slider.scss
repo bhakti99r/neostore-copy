@@ -1,0 +1,53 @@
+.slider {
+    &-content {
+        // background-image: url("../../../assets/images/homepage/home-springcollection.svg");
+        // width: 100%;
+        // background-repeat: no-repeat;
+        // object-fit: contain;
+        // height: 100%;
+        // background-size: cover;
+        // background-position: right;
+        // padding: 130px 0;
+
+        button{
+        //   max-width: 145px
+        }
+    }
+
+    &-title {
+        // @apply text-black-900 font-light relative mb-5;
+        // font-size: 40px;
+        // line-height: 1.2;
+        // padding-left: 15px;
+        
+        // &::before{
+        //     @apply absolute bg-black-900;
+        //     content: "";
+        //     width: 4px;
+        //     height: 90px;
+        //     left: 0;
+            
+        // }
+    }
+
+    &-desc{
+        // @apply text-3xl text-black-900 font-bold mb-10;
+    }
+
+    &-heading{
+        // @apply text-black-900 font-light mb-10 uppercase;
+        // font-size: 65px;
+        // line-height: 1.2;
+    }
+    
+}
+
+.slick{
+    &-next{
+        right: 20px;
+    }
+
+    &-prev{
+        left: 0;
+    }
+}

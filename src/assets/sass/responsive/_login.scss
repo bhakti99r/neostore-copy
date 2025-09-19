@@ -1,0 +1,23 @@
+.login {
+
+    &-left{
+        @include breakpoint(mobile-max){
+            // max-width: 370px !important;
+            margin: 0 auto;
+        }
+    }
+    &-page {
+        @include breakpoint(mobile-max) {
+            flex-direction: column;
+            width: 100%;
+            align-items: stretch !important;
+            gap: 20px;
+        }
+    }
+
+    &-content{
+        @include breakpoint(mobile-max){
+            max-width: 100% !important;
+        }
+    }
+}

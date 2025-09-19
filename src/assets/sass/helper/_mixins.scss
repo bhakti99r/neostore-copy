@@ -1,0 +1,76 @@
+$breakpoints: (
+  "extra-small-screen": (
+    max-width: 350px,
+  ),
+  "small-screen": (
+    max-width: 375px,
+  ),
+  "mobile-screen": (
+    max-width: 575px,
+  ),
+  "mobile-max": (
+    max-width: 767px,
+  ),
+  "ipad-max": (
+    max-width: 991px,
+  ),
+  "desktop-base": (
+    max-width: 1199px,
+  ),
+  "desktop-small": (
+    max-width: 1280px,
+  ),
+  "desktop-medium": (
+    max-width: 1366px,
+  ),
+  "desktop-large": (
+    max-width: 1440px,
+  ),
+  "desktop-xl": (
+    max-width: 1600px,
+  ),
+  "desktop-xxl": (
+    max-width: 1920px,
+  ),
+  "mac-1920": (
+    min-width: 1921px,
+  ),
+);
+
+@mixin breakpoint($name) {
+  @if map-has-key($breakpoints, $name) {
+    @media #{inspect(map-get($breakpoints, $name))} {
+      @content;
+    }
+  } @else {
+    @warn "Couldn't find a breakpoint named `#{$name}`.";
+  }
+}
+
+
+
+@mixin section-title {
+  @apply text-black-800 font-extrabold text-3xl;
+}
+
+// Define the scrollbar mixin
+@mixin custom-scrollbar($width: 6px, $thumb-color: #9ca3af, $track-color: #e5e7eb, $hover-color: #6b7280) {
+  &::-webkit-scrollbar {
+    width: $width;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: $track-color;
+    border-radius: 10px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: $thumb-color;
+    border-radius: 10px;
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    background: $hover-color;
+  }
+}
+

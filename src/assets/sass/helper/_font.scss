@@ -1,0 +1,44 @@
+@font-face {
+    font-family: $primary-font;
+    src: url('#{$font-path}/gotham/Gotham-Medium.woff2') format('woff2'),
+        url('#{$font-path}/gotham/Gotham-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: $primary-font;
+    src: url('#{$font-path}/gotham/Gotham-Light.woff2') format('woff2'),
+        url('#{$font-path}/gotham/Gotham-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: $primary-font;
+    src: url('#{$font-path}/gotham/Gotham-Bold.woff2') format('woff2'),
+        url('#{$font-path}/gotham/Gotham-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: $primary-font;
+    src: url('#{$font-path}/gotham/Gotham-Thin.woff2') format('woff2'),
+        url('#{$font-path}/gotham/Gotham-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: $primary-font;
+    src: url('#{$font-path}/gotham/Gotham-XLight.woff2') format('woff2'),
+        url('#{$font-path}/gotham/Gotham-XLight.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
