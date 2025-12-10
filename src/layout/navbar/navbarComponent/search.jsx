@@ -4,6 +4,7 @@ import { IoMdHeart } from "react-icons/io";
 import { RiShoppingBag2Fill } from "react-icons/ri";
 import { useAuth } from "../../../shared/context/authProvider";
 import { Link, useNavigate } from "react-router-dom";
+import { CiLogout } from "react-icons/ci";
 
 const Search = () => {
   const navigate = useNavigate();
@@ -22,10 +23,14 @@ const Search = () => {
         <IoMdSearch className="text-2xl text-black-800" />
       </div>
       {/* <div> */}
-      <FaUser
+      <CiLogout
         className="text-xl text-black-800 cursor-pointer"
         onClick={handleLogout}
       />
+      {/* <FaUser
+        className="text-xl text-black-800 cursor-pointer"
+        onClick={handleLogout}
+      /> */}
       <IoMdHeart
         className="text-xl text-black-800 cursor-pointer"
         onClick={goToFavourite}
